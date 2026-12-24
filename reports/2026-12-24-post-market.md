@@ -3,7 +3,7 @@
 **US stocks closed early at 13:00 ET (20:00 Bucharest). Markets are closed Friday, Dec 25. The next session is Monday, Dec 28.**
 
 **Data notes**
-- **Sources:** Massive refuses same-day and after-hours data on the current plan (`NOT_AUTHORIZED`). Closes, highs, lows, volume and after-hours (AH) prices come from StockAnalysis. Closes were spot-checked against Twelve Data for MU, RKLB and CRWV. Intraday timing uses Twelve Data 5-minute bars.
+- **Sources:** Massive refuses same-day and after-hours data on the current plan (`NOT_AUTHORIZED`). Closes, highs, lows, volume and after-hours (AH) prices come from StockAnalysis. I compared all 17 closes with Twelve Data: 16 match to within a cent, and SPY differs slightly (740.23 here, 740.08 there). Intraday timing uses Twelve Data 5-minute bars.
 - **Indicators** use Massive daily bars through Dec 23 plus today's bar: SMA 20/50/100/200, RSI(14), MACD(12,26,9), ATR(14).
 - **Relative volume (RVOL)** = today's preliminary volume ÷ 20-day average. The session lasted 3.5 of the usual 6.5 hours, so I also show a **time-adjusted** figure (÷ 0.54). That adjustment is an estimate [E].
 - **AH prices** were last refreshed at 16:41 ET, before AH trading ended.
